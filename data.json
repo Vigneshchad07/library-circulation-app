@@ -1,0 +1,212 @@
+[
+  {
+    "issue_id": 1,
+    "book_id": 101,
+    "title": "To Kill a Mockingbird",
+    "member_name": "Alice Johnson",
+    "issue_date": "2026-06-01",
+    "due_date": "2026-06-15",
+    "return_date": "2026-06-14",
+    "status": "returned"
+  },
+  {
+    "issue_id": 2,
+    "book_id": 102,
+    "title": "1984",
+    "member_name": "Bob Smith",
+    "issue_date": "2026-06-05",
+    "due_date": "2026-06-19",
+    "return_date": "2026-06-18",
+    "status": "returned"
+  },
+  {
+    "issue_id": 3,
+    "book_id": 103,
+    "title": "Pride and Prejudice",
+    "member_name": "Carol Davis",
+    "issue_date": "2026-06-10",
+    "due_date": "2026-06-24",
+    "return_date": "2026-06-22",
+    "status": "returned"
+  },
+  {
+    "issue_id": 4,
+    "book_id": 104,
+    "title": "The Great Gatsby",
+    "member_name": "Bob Smith",
+    "issue_date": "2026-06-12",
+    "due_date": "2026-06-26",
+    "return_date": "2026-06-25",
+    "status": "returned"
+  },
+  {
+    "issue_id": 5,
+    "book_id": 105,
+    "title": "Moby Dick",
+    "member_name": "Eve Wilson",
+    "issue_date": "2026-06-15",
+    "due_date": "2026-06-29",
+    "return_date": "2026-06-28",
+    "status": "returned"
+  },
+  {
+    "issue_id": 6,
+    "book_id": 106,
+    "title": "The Catcher in the Rye",
+    "member_name": "Frank Miller",
+    "issue_date": "2026-06-18",
+    "due_date": "2026-07-02",
+    "return_date": "2026-07-01",
+    "status": "returned"
+  },
+  {
+    "issue_id": 7,
+    "book_id": 107,
+    "title": "Brave New World",
+    "member_name": "Grace Lee",
+    "issue_date": "2026-05-01",
+    "due_date": "2026-05-15",
+    "return_date": "2026-05-20",
+    "status": "returned"
+  },
+  {
+    "issue_id": 8,
+    "book_id": 108,
+    "title": "The Hobbit",
+    "member_name": "Henry Brown",
+    "issue_date": "2026-05-10",
+    "due_date": "2026-05-24",
+    "return_date": "2026-06-01",
+    "status": "returned"
+  },
+  {
+    "issue_id": 9,
+    "book_id": 109,
+    "title": "Fahrenheit 451",
+    "member_name": "Iris Chen",
+    "issue_date": "2026-04-20",
+    "due_date": "2026-05-04",
+    "return_date": "2026-05-10",
+    "status": "returned"
+  },
+  {
+    "issue_id": 10,
+    "book_id": 110,
+    "title": "The Alchemist",
+    "member_name": "Jack White",
+    "issue_date": "2026-07-10",
+    "due_date": "2026-07-24",
+    "return_date": null,
+    "status": "issued"
+  },
+  {
+    "issue_id": 11,
+    "book_id": 111,
+    "title": "The Lord of the Rings",
+    "member_name": "Karen Black",
+    "issue_date": "2026-07-12",
+    "due_date": "2026-07-26",
+    "return_date": "2026-07-25",
+    "status": "issued"
+  },
+  {
+    "issue_id": 12,
+    "book_id": 112,
+    "title": "Harry Potter and the Sorcerer's Stone",
+    "member_name": "Leo Green",
+    "issue_date": "2026-07-15",
+    "due_date": "2026-07-29",
+    "return_date": null,
+    "status": "issued"
+  },
+  {
+    "issue_id": 13,
+    "book_id": 113,
+    "title": "The Da Vinci Code",
+    "member_name": "Maria Lopez",
+    "issue_date": "2026-07-18",
+    "due_date": "2026-08-01",
+    "return_date": null,
+    "status": "issued"
+  },
+  {
+    "issue_id": 14,
+    "book_id": 114,
+    "title": "The Road",
+    "member_name": "Nathan Adams",
+    "issue_date": "2026-06-20",
+    "due_date": "2026-07-04",
+    "return_date": null,
+    "status": "overdue"
+  },
+  {
+    "issue_id": 15,
+    "book_id": 115,
+    "title": "Gone Girl",
+    "member_name": "Olivia Scott",
+    "issue_date": "2026-06-25",
+    "due_date": "2026-07-09",
+    "return_date": null,
+    "status": "overdue"
+  },
+  {
+    "issue_id": 16,
+    "book_id": 116,
+    "title": "The Martian",
+    "member_name": "Paul Turner",
+    "issue_date": "2026-06-28",
+    "due_date": "2026-07-12",
+    "return_date": null,
+    "status": "overdue"
+  },
+  {
+    "issue_id": 17,
+    "book_id": 117,
+    "title": "Sapiens",
+    "member_name": "Quinn Harris",
+    "issue_date": "2026-06-15",
+    "due_date": "2026-06-29",
+    "return_date": null,
+    "status": "returned"
+  },
+  {
+    "issue_id": 18,
+    "book_id": 118,
+    "title": "The Art of War",
+    "member_name": "Rachel King",
+    "issue_date": "2022-01-15",
+    "due_date": "2022-01-29",
+    "return_date": null,
+    "status": "overdue"
+  },
+  {
+    "issue_id": 19,
+    "book_id": 119,
+    "title": "Crime and Punishment",
+    "member_name": "Carol Davis",
+    "issue_date": "2026-07-05",
+    "due_date": "2026-07-19",
+    "return_date": "2026-07-25",
+    "status": "issued"
+  },
+  {
+    "issue_id": 20,
+    "book_id": 120,
+    "title": "The Picture of Dorian Gray",
+    "member_name": "Sam Baker",
+    "issue_date": "2026-07-20",
+    "due_date": "2026-08-03",
+    "return_date": "2026-07-20",
+    "status": "returned"
+  },
+  {
+    "issue_id": 24,
+    "book_id": 998,
+    "title": "Test-Driven Development",
+    "member_name": "Late User",
+    "issue_date": "2026-07-01",
+    "due_date": "2026-07-14",
+    "return_date": "2026-07-26",
+    "status": "issued"
+  }
+]

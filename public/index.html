@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Library Circulation Register</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Library Circulation Register</h1>
+    <div class="header-actions">
+      <button id="themeToggle" class="theme-btn" aria-label="Toggle dark mode">
+        <svg class="icon-sun" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+          <circle cx="12" cy="12" r="5"/>
+          <path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/>
+        </svg>
+        <svg class="icon-moon" viewBox="0 0 24 24" width="18" height="18" fill="currentColor" style="display:none">
+          <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+        </svg>
+      </button>
+      <button id="exportBtn">Export CSV</button>
+    </div>
+  </header>
+
+  <section id="stats" class="stats-bar"></section>
+
+  <section id="addForm" class="form-section">
+    <h2>+ New Issue</h2>
+    <form id="issueForm">
+      <div class="form-row">
+        <div class="form-group">
+          <label for="bookId">Book ID</label>
+          <input type="number" id="bookId" min="1" required>
+        </div>
+        <div class="form-group">
+          <label for="titleInput">Title</label>
+          <input type="text" id="titleInput" required>
+        </div>
+        <div class="form-group">
+          <label for="memberName">Member</label>
+          <input type="text" id="memberName" required>
+        </div>
+        <div class="form-group">
+          <label for="issueDate">Issue Date</label>
+          <input type="date" id="issueDate" required>
+        </div>
+        <div class="form-group hidden" id="returnDateGroup">
+          <label for="returnDate">Return Date</label>
+          <input type="date" id="returnDate">
+        </div>
+        <div class="form-group form-actions">
+          <button type="submit" class="btn-primary" id="formSubmitBtn">Add Issue</button>
+          <button type="button" class="btn-cancel hidden" id="cancelBtn">Cancel</button>
+        </div>
+      </div>
+    </form>
+  </section>
+
+  <section class="toolbar">
+    <div class="search-box">
+      <input type="text" id="searchInput" placeholder="Search by title or member...">
+    </div>
+    <div class="filter-box">
+      <select id="statusFilter">
+        <option value="all">All Records</option>
+        <option value="issued">Issued</option>
+        <option value="returned">Returned</option>
+        <option value="overdue">Overdue</option>
+      </select>
+    </div>
+  </section>
+
+  <section id="loading" class="loading-state">
+    <div class="spinner"></div>
+    <p>Loading records...</p>
+  </section>
+  <section id="empty" class="empty-state hidden">
+    <div class="empty-icon">&#128218;</div>
+    <h3>No records yet</h3>
+    <p id="emptyMessage">Issue the first book to get started.</p>
+  </section>
+  <section id="error" class="error-state hidden">
+    <div class="error-icon">&#9888;</div>
+    <p id="errorMessage">Something went wrong while loading records.</p>
+    <button id="retryBtn" class="btn-primary">Retry</button>
+  </section>
+
+  <section id="tableSection">
+    <div class="table-wrapper">
+      <table id="issuesTable">
+        <thead>
+          <tr>
+            <th data-sort="title">Title <span class="sort-icon"></span></th>
+            <th>Book ID</th>
+            <th>Member</th>
+            <th data-sort="issue_date">Issued <span class="sort-icon"></span></th>
+            <th data-sort="due_date">Due <span class="sort-icon"></span></th>
+            <th>Returned</th>
+            <th data-sort="days_overdue">Days <span class="sort-icon"></span></th>
+            <th>Fine (₹)</th>
+            <th>Status</th>
+            <th>Actions</th>
+          </tr>
+        </thead>
+        <tbody id="issuesBody"></tbody>
+      </table>
+    </div>
+    <div id="cardContainer" class="card-container"></div>
+  </section>
+
+  <div id="toast" class="toast hidden"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
